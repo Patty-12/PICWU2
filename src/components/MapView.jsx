@@ -36,7 +36,7 @@ export default function MapView({ cities, onSelect }) {
       >
         <TileLayer
           attribution='&copy; OpenStreetMap contributors'
-          url="https://{s}.tile.openstreetmap.org/%7Bz%7D/%7Bx%7D/%7By%7D.png"
+          url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
         />
 
         {cities.map((c) => (
@@ -58,7 +58,7 @@ export default function MapView({ cities, onSelect }) {
       </MapContainer>
 
       <p className="muted" style={{ marginTop: 8 }}>
-        • Click en un marcador para ver el clima
+        • Click en un marcador para ver el clima  
         • Click en cualquier punto del mapa para consultar una ubicación personalizada
       </p>
     </div>
