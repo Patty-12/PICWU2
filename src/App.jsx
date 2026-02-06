@@ -5,6 +5,7 @@ import Loader from "./components/Loader";
 import ErrorState from "./components/ErrorState";
 import { hostCities } from "./data/hostCities";
 import { useWeather } from "./hooks/useWeather";
+import MapView from "./components/MapView";
 
 export default function App() {
   const { selectedCity, weather, status, error, loadWeather } = useWeather();
@@ -25,6 +26,10 @@ export default function App() {
         <CityList
           cities={hostCities}
           selectedCity={selectedCity}
+          onSelect={loadWeather}
+        />
+        <MapView
+          cities={hostCities}
           onSelect={loadWeather}
         />
 
